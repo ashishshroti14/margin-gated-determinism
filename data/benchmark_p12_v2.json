@@ -1,0 +1,294 @@
+{
+  "name": "p12-mgbid-math-48",
+  "n_items": 48,
+  "items": [
+    {
+      "id": "m_00",
+      "kind": 0,
+      "prompt": "A bakery makes 40 croissants and 24 muffins each morning. Over 7 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "448"
+    },
+    {
+      "id": "m_01",
+      "kind": 1,
+      "prompt": "A jacket costs $220. After a 10% discount, a flat $27 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "225"
+    },
+    {
+      "id": "m_02",
+      "kind": 2,
+      "prompt": "If 7x + 20 = 174, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "49"
+    },
+    {
+      "id": "m_03",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 12^2 + 3*6 - 9. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "153"
+    },
+    {
+      "id": "m_04",
+      "kind": 0,
+      "prompt": "A bakery makes 29 croissants and 35 muffins each morning. Over 8 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "512"
+    },
+    {
+      "id": "m_05",
+      "kind": 1,
+      "prompt": "A jacket costs $120. After a 20% discount, a flat $13 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "109"
+    },
+    {
+      "id": "m_06",
+      "kind": 2,
+      "prompt": "If 3x + 13 = 37, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "21"
+    },
+    {
+      "id": "m_07",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 16^2 + 3*9 - 12. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "271"
+    },
+    {
+      "id": "m_08",
+      "kind": 0,
+      "prompt": "A bakery makes 48 croissants and 16 muffins each morning. Over 3 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "192"
+    },
+    {
+      "id": "m_09",
+      "kind": 1,
+      "prompt": "A jacket costs $112. After a 25% discount, a flat $13 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "97"
+    },
+    {
+      "id": "m_10",
+      "kind": 2,
+      "prompt": "If 4x + 15 = 71, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "33"
+    },
+    {
+      "id": "m_11",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 6^2 + 3*11 - 25. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "44"
+    },
+    {
+      "id": "m_12",
+      "kind": 0,
+      "prompt": "A bakery makes 23 croissants and 14 muffins each morning. Over 4 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "148"
+    },
+    {
+      "id": "m_13",
+      "kind": 1,
+      "prompt": "A jacket costs $88. After a 25% discount, a flat $11 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "77"
+    },
+    {
+      "id": "m_14",
+      "kind": 2,
+      "prompt": "If 4x + 8 = 104, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "53"
+    },
+    {
+      "id": "m_15",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 9^2 + 3*12 - 10. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "107"
+    },
+    {
+      "id": "m_16",
+      "kind": 0,
+      "prompt": "A bakery makes 31 croissants and 30 muffins each morning. Over 3 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "183"
+    },
+    {
+      "id": "m_17",
+      "kind": 1,
+      "prompt": "A jacket costs $150. After a 20% discount, a flat $28 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "148"
+    },
+    {
+      "id": "m_18",
+      "kind": 2,
+      "prompt": "If 4x + 5 = 65, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "35"
+    },
+    {
+      "id": "m_19",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 10^2 + 3*11 - 13. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "120"
+    },
+    {
+      "id": "m_20",
+      "kind": 0,
+      "prompt": "A bakery makes 43 croissants and 34 muffins each morning. Over 4 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "308"
+    },
+    {
+      "id": "m_21",
+      "kind": 1,
+      "prompt": "A jacket costs $136. After a 25% discount, a flat $11 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "113"
+    },
+    {
+      "id": "m_22",
+      "kind": 2,
+      "prompt": "If 5x + 10 = 90, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "37"
+    },
+    {
+      "id": "m_23",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 15^2 + 3*8 - 18. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "231"
+    },
+    {
+      "id": "m_24",
+      "kind": 0,
+      "prompt": "A bakery makes 29 croissants and 18 muffins each morning. Over 6 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "282"
+    },
+    {
+      "id": "m_25",
+      "kind": 1,
+      "prompt": "A jacket costs $160. After a 10% discount, a flat $20 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "164"
+    },
+    {
+      "id": "m_26",
+      "kind": 2,
+      "prompt": "If 7x + 12 = 173, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "51"
+    },
+    {
+      "id": "m_27",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 18^2 + 3*6 - 15. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "327"
+    },
+    {
+      "id": "m_28",
+      "kind": 0,
+      "prompt": "A bakery makes 37 croissants and 18 muffins each morning. Over 3 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "165"
+    },
+    {
+      "id": "m_29",
+      "kind": 1,
+      "prompt": "A jacket costs $152. After a 25% discount, a flat $19 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "133"
+    },
+    {
+      "id": "m_30",
+      "kind": 2,
+      "prompt": "If 3x + 18 = 60, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "33"
+    },
+    {
+      "id": "m_31",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 11^2 + 3*14 - 11. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "152"
+    },
+    {
+      "id": "m_32",
+      "kind": 0,
+      "prompt": "A bakery makes 33 croissants and 17 muffins each morning. Over 6 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "300"
+    },
+    {
+      "id": "m_33",
+      "kind": 1,
+      "prompt": "A jacket costs $140. After a 25% discount, a flat $7 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "112"
+    },
+    {
+      "id": "m_34",
+      "kind": 2,
+      "prompt": "If 7x + 10 = 122, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "37"
+    },
+    {
+      "id": "m_35",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 12^2 + 3*9 - 18. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "153"
+    },
+    {
+      "id": "m_36",
+      "kind": 0,
+      "prompt": "A bakery makes 29 croissants and 21 muffins each morning. Over 6 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "300"
+    },
+    {
+      "id": "m_37",
+      "kind": 1,
+      "prompt": "A jacket costs $160. After a 20% discount, a flat $28 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "156"
+    },
+    {
+      "id": "m_38",
+      "kind": 2,
+      "prompt": "If 3x + 25 = 49, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "21"
+    },
+    {
+      "id": "m_39",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 13^2 + 3*7 - 13. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "177"
+    },
+    {
+      "id": "m_40",
+      "kind": 0,
+      "prompt": "A bakery makes 47 croissants and 12 muffins each morning. Over 9 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "531"
+    },
+    {
+      "id": "m_41",
+      "kind": 1,
+      "prompt": "A jacket costs $140. After a 25% discount, a flat $23 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "128"
+    },
+    {
+      "id": "m_42",
+      "kind": 2,
+      "prompt": "If 6x + 14 = 80, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "27"
+    },
+    {
+      "id": "m_43",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 13^2 + 3*9 - 23. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "173"
+    },
+    {
+      "id": "m_44",
+      "kind": 0,
+      "prompt": "A bakery makes 36 croissants and 16 muffins each morning. Over 7 mornings, how many pastries does it make in total? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "364"
+    },
+    {
+      "id": "m_45",
+      "kind": 1,
+      "prompt": "A jacket costs $160. After a 10% discount, a flat $26 shipping fee is added. What is the final price in dollars? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "170"
+    },
+    {
+      "id": "m_46",
+      "kind": 2,
+      "prompt": "If 5x + 13 = 68, what is the exact integer value of 2x + 5? Be concise and put your final integer inside \\boxed{}.",
+      "gold": "27"
+    },
+    {
+      "id": "m_47",
+      "kind": 3,
+      "prompt": "Compute the exact integer value of 10^2 + 3*8 - 16. Be concise and put your final integer inside \\boxed{}.",
+      "gold": "108"
+    }
+  ]
+}
